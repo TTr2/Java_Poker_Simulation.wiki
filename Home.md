@@ -1,6 +1,6 @@
 Poker sim built in Java. My first Java project!
 
-[Screenshot]([[https://github.com/TTr2/Java_Poker_Simulation/Java_Poker_Screenshot.jpg|alt=octocat]])
+![Screenshot]([[https://github.com/TTr2/Java_Poker_Simulation/master/Java_Poker_Screenshot.jpg|alt=octocat]])
 
 The simulation deals 8 hands of cards and plays through the hand, indicating the leading hand until the river is dealt.
 - Press SPACE to advance the round.
